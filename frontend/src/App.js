@@ -498,7 +498,7 @@ const TTSPlayground = () => {
                           className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white"
                         >
                           {loading ? 'Generating...' : 'Generate Speech'}
-                          <Waveform className="h-4 w-4 ml-2" />
+                          <AudioWaveform className="h-4 w-4 ml-2" />
                         </Button>
                         
                         {audioUrl && (
